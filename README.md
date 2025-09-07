@@ -1,16 +1,27 @@
-# tugaspm
+Deskripsi aplikasi:
+Aplikasi to do Mini adalah aplikasi yang dapat membantu pengguna untuk mengatur kegiatan sehari-hari dengan terjadwal.
 
-A new Flutter project.
+Alasan memilih to do min:
+karna aplikasi ini mudah di buat dan juga berguna dalam mengatur kegiatan sehari-hari secara terjadwal.
 
-## Getting Started
+widget tree:
 
-This project is a starting point for a Flutter application.
+My app:
+    MaterialApp
+    HomeScreen
 
-A few resources to get you started if this is your first Flutter project:
+HomeScreen (Scaffold)
+    AppBar → judul "My To-Do List"
+    Body → Column
+        Expanded → ListView.builder (menampilkan daftar to-do)
+        Padding → Row
+            Expanded → TextField (input teks to-do)
+            ElevatedButton (tombol "Tambah")
+    FloatingActionButton → navigasi ke DetailScreen
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+DetailScreen (Scaffold)
+    AppBar → judul "Detail To-Do"
+    Body → ListView
+        ListTile → total to-do
+        ListTile → jumlah selesai
+        ListTile → jumlah belum selesai
